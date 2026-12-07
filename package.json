@@ -67,7 +67,9 @@
     "minimatch@^9.0.0": {
       "brace-expansion": "2.1.7"
     },
-    "argparse@^1.0.0": "2.0.1"
+    "argparse@^1.0.0": "2.0.1",
+    "glob@>=9": "14.0.6",
+    "minimatch@>=9": "11.0.10"
   },
   "repository": {
     "type": "git",
